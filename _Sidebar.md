@@ -1,6 +1,6 @@
 Model types
 
-* Prairie
+* [Prairie](https://github.com/CentreForHydrology/CRHM_models/wiki/Prairie)
 * Mountain
 * Arctic
 * Boreal forest
