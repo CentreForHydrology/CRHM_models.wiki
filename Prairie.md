@@ -1,0 +1,1 @@
+Prairie models are noted for their semi-arid climate, gentle topography, deeply frozen soils and, frequently, their variable connected/contributing basin fractions.
