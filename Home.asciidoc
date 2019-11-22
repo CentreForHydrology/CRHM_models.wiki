@@ -1,4 +1,0 @@
-This is the location for documentation about each of the models in the repository.
-The models are organised by their dominant ecozone.
-
-
