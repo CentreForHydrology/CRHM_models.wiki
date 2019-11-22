@@ -1,9 +1,9 @@
 Model types
 
 <ul>
-  <li>Top level page
+  <li>Home
     <ul>
-      <li>[Prairie](https://github.com/CentreForHydrology/CRHM_models/tree/master/Prairie)</li>
+      <li>Prairie</li>
       <li>Mountain</li>
     </ul>
   </li>
