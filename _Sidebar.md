@@ -1,10 +1,9 @@
-Model types
+# My menu
+* [Home][home]
+* [Arctic][arctic]
+* [Boreal forest][boreal_forest]
+* [Mountain][mountain]
+* [Prairie][prairie]
 
-<ul>
-  <li>Home
-    <ul>
-      <li>Prairie</li>
-      <li>Mountain</li>
-    </ul>
-  </li>
-</ul>
+[home]: https://github.com/CentreForHydrology/CRHM_models/wiki
+[prairie]: https://github.com/CentreForHydrology/CRHM_models/wiki/Prairie
